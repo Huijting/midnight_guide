@@ -1,11 +1,12 @@
 {
   "bountiful_delves": [
     "Silvermoon City: Collegiate Calamity",
-    "Active"
+    "Voidstorm: Sunkiller Sanctum"
   ],
   "bountiful_delve_ids": [
-    "collegiate_calamity"
+    "collegiate_calamity",
+    "sunkiller_sanctum"
   ],
   "daily_prey": [],
-  "last_updated": "2026-12-10 23:56:30"
+  "last_updated": "2026-12-11 00:14:37"
 }
