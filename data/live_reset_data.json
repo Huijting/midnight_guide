@@ -1,12 +1,12 @@
 {
   "bountiful_delves": [
-    "Silvermoon City: Collegiate Calamity",
-    "Voidstorm: Sunkiller Sanctum"
+    "Eversong Woods: The Shadow Enclave",
+    "Silvermoon City: The Darkway"
   ],
   "bountiful_delve_ids": [
-    "collegiate_calamity",
-    "sunkiller_sanctum"
+    "shadow_enclave",
+    "the_darkway"
   ],
   "daily_prey": [],
-  "last_updated": "2026-12-11 01:26:17"
+  "last_updated": "2026-12-12 00:21:48"
 }
