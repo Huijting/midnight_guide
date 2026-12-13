@@ -1,9 +1,12 @@
 {
   "bountiful_delves": [
-    "Active",
-    "Active"
+    "Eversong Woods: The Shadow Enclave",
+    "Silvermoon City: The Darkway"
   ],
-  "bountiful_delve_ids": [],
+  "bountiful_delve_ids": [
+    "shadow_enclave",
+    "the_darkway"
+  ],
   "daily_prey": [],
-  "last_updated": "2026-12-12 23:58:49"
+  "last_updated": "2026-12-13 22:44:30"
 }
