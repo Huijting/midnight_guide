@@ -1,12 +1,12 @@
 {
   "bountiful_delves": [
-    "Eversong Woods: The Shadow Enclave",
-    "Silvermoon City: The Darkway"
+    "Silvermoon City: Collegiate Calamity",
+    "Harandar: The Grudge Pit"
   ],
   "bountiful_delve_ids": [
-    "shadow_enclave",
-    "the_darkway"
+    "collegiate_calamity",
+    "grudge_pit"
   ],
   "daily_prey": [],
-  "last_updated": "2026-12-13 23:42:46"
+  "last_updated": "2026-12-15 03:26:54"
 }
