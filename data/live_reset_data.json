@@ -1,11 +1,12 @@
 {
   "bountiful_delves": [
-    "Zul'Aman: Atal'Aman",
-    "Active"
+    "Silvermoon City: Collegiate Calamity",
+    "Silvermoon City: The Darkway"
   ],
   "bountiful_delve_ids": [
-    "atalaman"
+    "collegiate_calamity",
+    "the_darkway"
   ],
   "daily_prey": [],
-  "last_updated": "2026-12-16 03:39:55"
+  "last_updated": "2026-12-16 17:53:07"
 }
