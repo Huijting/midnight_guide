@@ -1,12 +1,9 @@
 {
   "bountiful_delves": [
-    "Silvermoon City: Collegiate Calamity",
-    "Silvermoon City: The Darkway"
+    "Active",
+    "Active"
   ],
-  "bountiful_delve_ids": [
-    "collegiate_calamity",
-    "the_darkway"
-  ],
+  "bountiful_delve_ids": [],
   "daily_prey": [],
-  "last_updated": "2026-12-16 18:52:35"
+  "last_updated": "2026-12-17 14:07:54"
 }
