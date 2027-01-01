@@ -1,9 +1,11 @@
 {
   "bountiful_delves": [
-    "Active",
+    "Silvermoon City: The Darkway",
     "Active"
   ],
-  "bountiful_delve_ids": [],
+  "bountiful_delve_ids": [
+    "the_darkway"
+  ],
   "daily_prey": [],
-  "last_updated": "2026-12-31 16:18:34"
+  "last_updated": "2027-01-01 15:43:09"
 }
