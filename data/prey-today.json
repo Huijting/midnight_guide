@@ -1,23 +1,23 @@
 {
-  "fetched": "2027-01-01T15:43:05.424Z",
-  "reset": "2027-01-01",
+  "fetched": "2027-01-02T14:21:48.935Z",
+  "reset": "2027-01-02",
   "region": "EU",
   "resetTimezone": "Europe/Berlin",
   "resetHourLocal": 7,
   "source": "computed",
   "targets": [
-    "neydra_the_starving",
+    "deliah_gloomsong",
+    "imperator_enigmalia",
     "grothoz_the_burning_shadow",
+    "consul_nebulor",
     "wing_of_akilzon",
-    "ranger_swiftglade",
-    "mordril_shadowfell",
-    "senior_tinker_oszwold",
-    "magister_sunbreaker",
     "nexus_edge_hadim",
-    "praetor_singularis",
-    "thornspeaker_edgath",
+    "executor_kaenius",
+    "lamyne_of_the_undercroft",
+    "neydra_the_starving",
+    "ranger_swiftglade",
     "talon_of_janalaii",
-    "executor_kaenius"
+    "praetor_singularis"
   ],
   "note": "Computed set = same seed as app fallback (midnight-prey-v1- + reset date). Wowhead has no daily Prey TIW block yet; this file updates daily via GitHub Actions so clients always network-fetch a fresh list. When Wowhead adds a widget, extend WOWHEAD_PREY_NAME_TO_ID + tryParseWowheadDailyPrey."
 }
